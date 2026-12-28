@@ -33,6 +33,8 @@ body { margin:0; background:var(--bg); color:var(--slate); font:16px/1.7 'Inter'
 .spotlight { position:fixed; inset:0; pointer-events:none; background:radial-gradient(600px at var(--x,50%) var(--y,50%),rgba(29,78,216,.15),transparent 80%); }
 .page { position:relative; max-width:720px; margin:auto; padding:64px 24px 120px; }
 a { color:inherit; }
+.case-intro a,.proj-section a { color:var(--accent); text-decoration:underline; text-underline-offset:3px; text-decoration-color:rgba(100,255,218,.4); }
+.case-intro a:hover,.proj-section a:hover { text-decoration-color:var(--accent); }
 .back { display:inline-flex; align-items:center; gap:8px; margin-bottom:64px; text-decoration:none; text-transform:uppercase; letter-spacing:.1em; font:500 12px 'JetBrains Mono',monospace; }
 .back:hover,.proj-nav a:hover .proj-nav-title { color:var(--accent); }
 .back svg { width:16px; height:16px; }
@@ -68,7 +70,7 @@ a { color:inherit; }
 <p class="proj-year">2026 · Собственный проект · Разработка и SEO</p>
 <h1 class="proj-title">ZenAir</h1>
 <p class="proj-subtitle">Интернет-магазин и подбор климатической техники</p>
-<p class="case-intro">Магазин на WordPress и WooCommerce, в котором технический каталог связан с подбором оборудования, сравнением моделей и справочником функций.</p>
+<p class="case-intro">Магазин на WordPress и WooCommerce, работающий на <a href="https://zenair.by/" target="_blank" rel="noopener">zenair.by</a>: технический каталог связан с подбором оборудования, сравнением моделей и справочником функций.</p>
 <div class="proj-links"><a class="btn" href="https://zenair.by/" target="_blank" rel="noopener">Открыть магазин ↗</a><a class="btn" href="https://github.com/qwerty348810/zenairfree" target="_blank" rel="noopener">Код на GitHub ↗</a><a class="btn" href="/projects/zenair-app.html">Кейс приложения →</a>
 </div>
 <dl class="case-facts">
@@ -214,7 +216,7 @@ a { color:inherit; }
 <section id="result" class="proj-section">
 <p class="proj-section-title">08 / Результат и открытый код</p>
 <h2 class="case-heading">Магазин работает, код опубликован</h2>
-<p>Магазин работает на собственной теме: подбор, сравнение, справочник и автоматизация данных закрывают цикл от прайса поставщика до продажи. В отдельном приложении менеджер собирает из каталога коммерческое предложение — об этом отдельный кейс.</p>
+<p>Магазин работает на собственной теме — живая версия: <a href="https://zenair.by/" target="_blank" rel="noopener">zenair.by</a>. Подбор, сравнение, справочник и автоматизация данных закрывают цикл от прайса поставщика до продажи. В отдельном приложении менеджер собирает из каталога коммерческое предложение — об этом отдельный кейс.</p>
 <p>Код темы и плагина SEO-мета выложен как портфолио: персональные данные заменены на вымышленные, защитные модули остаются в приватном репозитории, а в открытом — точки их интеграции.</p>
 </section>
 <figure class="case-figure case-figure--tall"><a href="/img/projects/zenair-github.png" target="_blank" rel="noopener" aria-label="Открыть скриншот: Репозиторий zenairfree на GitHub"><img src="/img/projects/zenair-github.png" alt="Открытый репозиторий zenairfree на GitHub: README со скриншотами, GPL-2.0, история коммитов" width="1425" height="6684" loading="lazy"></a>
