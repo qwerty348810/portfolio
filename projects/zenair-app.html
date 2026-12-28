@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZenAir App — расчёт и отправка коммерческого предложения — Дмитрий Яковлев</title>
-<meta name="description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, API и Playwright.">
+<meta name="description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 507 автотестов и CI.">
 <link rel="icon" href="/img/icons/favicon.ico">
 <link rel="canonical" href="https://dmitryyakovlev.by/projects/zenair-app.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Дмитрий Яковлев">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="ZenAir App — расчёт и отправка коммерческого предложения — Дмитрий Яковлев">
-<meta property="og:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, API и Playwright.">
+<meta property="og:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 507 автотестов и CI.">
 <meta property="og:url" content="https://dmitryyakovlev.by/projects/zenair-app.html">
 <meta property="og:image" content="https://dmitryyakovlev.by/img/projects/zenair-app-cover.webp">
 <meta property="og:image:width" content="1600">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="ZenAir App — расчёт и отправка коммерческого предложения">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ZenAir App — расчёт и отправка коммерческого предложения — Дмитрий Яковлев">
-<meta name="twitter:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, API и Playwright.">
+<meta name="twitter:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 507 автотестов и CI.">
 <meta name="twitter:image" content="https://dmitryyakovlev.by/img/projects/zenair-app-cover.webp">
 <style>
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 700; font-display: swap; src: url('/fonts/inter-cyrillic.woff2') format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
@@ -70,7 +70,7 @@ a { color:inherit; }
 <h1 class="proj-title">ZenAir App</h1>
 <p class="proj-subtitle">Расчёт и отправка коммерческого предложения клиенту</p>
 <p class="case-intro">Клиент сравнивает предложения нескольких компаний. ZenAir App помогает отправить ему расчёт с оборудованием, стоимостью работ, скидкой и итоговой суммой — чтобы он мог вернуться к предложению, когда будет готов принять решение.</p>
-<div class="proj-links"><a class="btn" href="#scenario">Как формируется КП ↓</a><a class="btn" href="#testing">Тестирование ↓</a><a class="btn" href="/projects/zenair.html">Кейс магазина →</a>
+<div class="proj-links"><a class="btn" href="#scenario">Как формируется КП ↓</a><a class="btn" href="#testing">Тестирование ↓</a><a class="btn" href="https://github.com/qwerty348810/zenair-app" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.53 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub: код и тесты</a><a class="btn" href="/projects/zenair.html">Кейс магазина →</a>
 </div>
 <dl class="case-facts">
 <div>
@@ -86,7 +86,7 @@ a { color:inherit; }
 <dd>React · TypeScript · Express · Prisma · MySQL · Playwright</dd>
 </div>
 </dl>
-<nav class="case-toc" aria-label="Разделы кейса"><a href="#task">Задача</a><a href="#scenario">Формирование КП</a><a href="#return">Возврат к расчёту</a><a href="#solutions">Решения</a><a href="#testing">Проверки</a>
+<nav class="case-toc" aria-label="Разделы кейса"><a href="#task">Задача</a><a href="#scenario">Формирование КП</a><a href="#return">Возврат к расчёту</a><a href="#solutions">Решения</a><a href="#testing">Проверки</a><a href="#ci">CI и надёжность</a>
 </nav>
 
 <section id="task" class="proj-section">
@@ -210,12 +210,36 @@ a { color:inherit; }
 </tbody>
 </table>
 </div>
-<p>В браузерном сценарии менеджера API подменяется тестовыми ответами: тест не создаёт реальные клиентские записи. Также проверяется отсутствие горизонтального переполнения на мобильном размере экрана.</p>
+<p><strong>507 юнит-тестов в 57 файлах</strong> покрывают все шесть пакетов монорепозитория: API — 245, конструктор КП — 177, панель управления — 45, приложение монтажника — 15, общие пакеты — 15, терминал — 10. Помимо сценариев пользователя проверяются контракты доступа (401/404 по ролям), rate-limit на вход и приватность публичных ссылок: КП по токену отдаётся без заметок и email клиента — это зафиксировано отдельными тестами.</p>
+<p>В браузерном сценарии менеджера API подменяется тестовыми ответами: тест не создаёт реальные клиентские записи. Часть e2e-сценариев — вход менеджера и экспорт документа — наоборот, выполняется против реального бэкенда и базы данных, без моков. Также проверяется отсутствие горизонтального переполнения на мобильном размере экрана.</p>
 <p>Системное меню отправки на скриншоте показывает работу функции на Android. Оно не входит в описанный Playwright-сценарий скачивания PNG.</p>
 </section>
 
+<section id="ci" class="proj-section">
+<p class="proj-section-title">06 / CI и надёжность</p>
+<h2 class="case-heading">Каждый пуш проверяется автоматически</h2>
+<div class="case-grid">
+<article class="case-card">
+<h3>CI на GitHub Actions</h3>
+<p>На каждый пуш: typecheck всех шести пакетов и полный юнит-прогон (507 тестов) на Node 20. Статус сборки — бейджем в README репозитория.</p>
+</article>
+<article class="case-card">
+<h3>Аудит зависимостей</h3>
+<p>npm audit нашёл 37 уязвимостей; разделены прод- (11) и дев-цепочки (26). В проде закрыты 10 из 11 — включая критическую подмену IP, обходившую rate-limit, — обновлениями в пределах семвера с регресс-прогоном.</p>
+</article>
+<article class="case-card">
+<h3>Выкладка с проверками</h3>
+<p>Фиксы задеплоены на боевой сервер: бэкап, обновление пакетов, рестарт; затем контроль снаружи — health-check, вход, главная, 401 на защищённом разделе.</p>
+</article>
+<article class="case-card">
+<h3>Публикация в open source</h3>
+<p>Перед открытием репозитория: ротация секретов, проверка всей истории коммитов на утечки, README с документацией и запуском. Код доступен публично.</p>
+</article>
+</div>
+</section>
+
 <section id="additional" class="proj-section">
-<p class="proj-section-title">06 / Дополнительные возможности</p>
+<p class="proj-section-title">07 / Дополнительные возможности</p>
 <h2 class="case-heading">Что ещё есть в приложении</h2>
 <p>Ролевой доступ, панель управления, монтажные заявки и интерфейсы сотрудников поддерживают дальнейшую работу с заказом. Основной сценарий этого кейса — подготовка понятного расчёта и отправка предложения клиенту.</p>
 <p><strong>Могу продемонстрировать формирование КП и автотесты, разобрать расчёты, экспорт и технические решения на собеседовании.</strong>
