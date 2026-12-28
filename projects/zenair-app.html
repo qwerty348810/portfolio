@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZenAir App — расчёт и отправка коммерческого предложения — Дмитрий Яковлев</title>
-<meta name="description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 507 автотестов и CI.">
+<meta name="description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 514 автотестов и CI.">
 <link rel="icon" href="/img/icons/favicon.ico">
 <link rel="canonical" href="https://dmitryyakovlev.by/projects/zenair-app.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Дмитрий Яковлев">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="ZenAir App — расчёт и отправка коммерческого предложения — Дмитрий Яковлев">
-<meta property="og:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 507 автотестов и CI.">
+<meta property="og:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 514 автотестов и CI.">
 <meta property="og:url" content="https://dmitryyakovlev.by/projects/zenair-app.html">
 <meta property="og:image" content="https://dmitryyakovlev.by/img/projects/zenair-app-cover.webp">
 <meta property="og:image:width" content="1600">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="ZenAir App — расчёт и отправка коммерческого предложения">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ZenAir App — расчёт и отправка коммерческого предложения — Дмитрий Яковлев">
-<meta name="twitter:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 507 автотестов и CI.">
+<meta name="twitter:description" content="Разработка приложения для расчёта оборудования и работ, формирования КП в PDF/PNG и отправки клиенту. React, TypeScript, Express, Prisma, 514 автотестов и CI.">
 <meta name="twitter:image" content="https://dmitryyakovlev.by/img/projects/zenair-app-cover.webp">
 <style>
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 700; font-display: swap; src: url('/fonts/inter-cyrillic.woff2') format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
@@ -210,7 +210,7 @@ a { color:inherit; }
 </tbody>
 </table>
 </div>
-<p><strong>507 юнит-тестов в 57 файлах</strong> покрывают все шесть пакетов монорепозитория: API — 245, конструктор КП — 177, панель управления — 45, приложение монтажника — 15, общие пакеты — 15, терминал — 10. Помимо сценариев пользователя проверяются контракты доступа (401/404 по ролям), rate-limit на вход и приватность публичных ссылок: КП по токену отдаётся без заметок и email клиента — это зафиксировано отдельными тестами.</p>
+<p><strong>514 юнит-тестов в 58 файлах</strong> покрывают все шесть пакетов монорепозитория: API — 252, конструктор КП — 177, панель управления — 45, приложение монтажника — 15, общие пакеты — 15, терминал — 10. Помимо сценариев пользователя проверяются контракты доступа (401/404 по ролям), rate-limit на вход и приватность публичных ссылок: КП по токену отдаётся без заметок и email клиента — это зафиксировано отдельными тестами.</p>
 <p>В браузерном сценарии менеджера API подменяется тестовыми ответами: тест не создаёт реальные клиентские записи. Часть e2e-сценариев — вход менеджера и экспорт документа — наоборот, выполняется против реального бэкенда и базы данных, без моков. Также проверяется отсутствие горизонтального переполнения на мобильном размере экрана.</p>
 <p>Системное меню отправки на скриншоте показывает работу функции на Android. Оно не входит в описанный Playwright-сценарий скачивания PNG.</p>
 </section>
@@ -221,7 +221,7 @@ a { color:inherit; }
 <div class="case-grid">
 <article class="case-card">
 <h3>CI на GitHub Actions</h3>
-<p>На каждый пуш: typecheck всех шести пакетов и полный юнит-прогон (507 тестов) на Node 20. Статус сборки — бейджем в README репозитория.</p>
+<p>На каждый пуш: typecheck всех шести пакетов и полный юнит-прогон (514 тестов) на Node 20. Статус сборки — бейджем в README репозитория.</p>
 </article>
 <article class="case-card">
 <h3>Аудит зависимостей</h3>
