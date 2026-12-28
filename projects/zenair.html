@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZenAir — интернет-магазин климатической техники — Дмитрий Яковлев</title>
-<meta name="description" content="Разработка магазина WordPress и WooCommerce: каталог, подбор и сравнение кондиционеров, справочник функций и интеграции.">
+<meta name="description" content="Разработка магазина WordPress и WooCommerce: собственная тема, защита и рейт-лимиты, автоматизация прайсов 15 поставщиков, ИИ-конвейер контента, самописная аналитика и Telegram-интеграции. Открытый код на GitHub.">
 <link rel="icon" href="/img/icons/favicon.ico">
 <link rel="canonical" href="https://dmitryyakovlev.by/projects/zenair.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Дмитрий Яковлев">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="ZenAir — интернет-магазин климатической техники — Дмитрий Яковлев">
-<meta property="og:description" content="Разработка магазина WordPress и WooCommerce: каталог, подбор и сравнение кондиционеров, справочник функций и интеграции.">
+<meta property="og:description" content="Разработка магазина WordPress и WooCommerce: собственная тема, защита и рейт-лимиты, автоматизация прайсов 15 поставщиков, ИИ-конвейер контента, самописная аналитика и Telegram-интеграции. Открытый код на GitHub.">
 <meta property="og:url" content="https://dmitryyakovlev.by/projects/zenair.html">
 <meta property="og:image" content="https://dmitryyakovlev.by/img/projects/zenair-cover.webp">
 <meta property="og:image:width" content="1600">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="ZenAir — интернет-магазин климатической техники">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ZenAir — интернет-магазин климатической техники — Дмитрий Яковлев">
-<meta name="twitter:description" content="Разработка магазина WordPress и WooCommerce: каталог, подбор и сравнение кондиционеров, справочник функций и интеграции.">
+<meta name="twitter:description" content="Разработка магазина WordPress и WooCommerce: собственная тема, защита и рейт-лимиты, автоматизация прайсов 15 поставщиков, ИИ-конвейер контента, самописная аналитика и Telegram-интеграции. Открытый код на GitHub.">
 <meta name="twitter:image" content="https://dmitryyakovlev.by/img/projects/zenair-cover.webp">
 <style>
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 700; font-display: swap; src: url('/fonts/inter-cyrillic.woff2') format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
@@ -69,23 +69,23 @@ a { color:inherit; }
 <h1 class="proj-title">ZenAir</h1>
 <p class="proj-subtitle">Интернет-магазин и подбор климатической техники</p>
 <p class="case-intro">Магазин на WordPress и WooCommerce, в котором технический каталог связан с подбором оборудования, сравнением моделей и справочником функций.</p>
-<div class="proj-links"><a class="btn" href="https://zenair.by/" target="_blank" rel="noopener">Открыть магазин ↗</a><a class="btn" href="/projects/zenair-app.html">Кейс приложения →</a>
+<div class="proj-links"><a class="btn" href="https://zenair.by/" target="_blank" rel="noopener">Открыть магазин ↗</a><a class="btn" href="https://github.com/qwerty348810/zenairfree" target="_blank" rel="noopener">Код на GitHub ↗</a><a class="btn" href="/projects/zenair-app.html">Кейс приложения →</a>
 </div>
 <dl class="case-facts">
 <div>
 <dt>Моя роль</dt>
-<dd>Разработка интерфейса и функциональности, структура каталога, SEO</dd>
+<dd>Тема WordPress с нуля, автоматизация данных и контента, безопасность, SEO</dd>
 </div>
 <div>
 <dt>Основа</dt>
-<dd>WordPress · WooCommerce · PHP · JavaScript</dd>
+<dd>WordPress · WooCommerce · PHP · JavaScript · Telegram API · ИИ-агенты</dd>
 </div>
 <div>
-<dt>Сценарий</dt>
-<dd>Разобраться в характеристиках → подобрать → сравнить → обратиться</dd>
+<dt>Масштаб</dt>
+<dd>~80 модулей темы · 15 поставщиков прайсов · 523 особенности в справочнике · более 1000 коммитов</dd>
 </div>
 </dl>
-<nav class="case-toc" aria-label="Разделы кейса"><a href="#task">Задача</a><a href="#catalog">Каталог</a><a href="#knowledge">Справочник</a><a href="#integrations">Интеграции</a><a href="#result">Результат</a>
+<nav class="case-toc" aria-label="Разделы кейса"><a href="#task">Задача</a><a href="#security">Безопасность</a><a href="#catalog">Каталог</a><a href="#data">Данные</a><a href="#ai">ИИ-контент</a><a href="#integrations">Интеграции</a><a href="#result">Результат</a>
 </nav>
 <figure class="case-figure"><a href="/img/projects/zenair-home.webp" target="_blank" rel="noopener" aria-label="Открыть скриншот: Главная ZenAir с помощником подбора кондиционера"><img src="/img/projects/zenair-home.webp" alt="Главная ZenAir с помощником подбора кондиционера" width="1440" height="1000" loading="lazy"></a>
 <figcaption>Главная страница: начать выбор можно с вопросов о помещении или перейти в каталог.</figcaption>
@@ -94,10 +94,34 @@ a { color:inherit; }
 <p class="proj-section-title">01 / Задача</p>
 <h2 class="case-heading">Помочь выбрать технику под помещение</h2>
 <p>У кондиционеров много характеристик: мощность, уровень шума, температура работы на обогрев и набор функций. Одного списка моделей недостаточно, чтобы понять, что подходит для конкретного помещения.</p>
-<p>Я разработал магазин, где покупатель может начать с простого подбора, изучить параметры и сравнить варианты. Работал над собственной темой WordPress, модулями WooCommerce, интерфейсами и связями между товарами и справочными материалами.</p>
+<p>Я разработал магазин, где покупатель может начать с простого подбора, изучить параметры и сравнить варианты. Работал над собственной темой WordPress, модулями WooCommerce, интерфейсами и связями между товарами и справочными материалами. Тему собирал сам — около 80 самодостаточных модулей, ванильный JavaScript без jQuery и сторонних библиотек.</p>
+</section>
+<section id="security" class="proj-section">
+<p class="proj-section-title">02 / Безопасность и тесты</p>
+<h2 class="case-heading">Своё защитное ядро вместо сторонних плагинов</h2>
+<p>Магазин — платёжная и персональная точка входа, поэтому защитный контур собран руками, без универсальных плагинов безопасности: каждый механизм знает структуру данных сайта.</p>
+<div class="case-grid">
+<article class="case-card">
+<h3>Алерты атак в Telegram</h3>
+<p>Брутфорс логинов, появление нового администратора, аномалии — уведомления в канал в момент события, плюс регулярный дайджест.</p>
+</article>
+<article class="case-card">
+<h3>Рейт-лимиты по IP</h3>
+<p>На всех публичных REST-эндпоинтах: заявки, подбор, аналитика. Флуд одного источника отсекается до нагрузки на базу.</p>
+</article>
+<article class="case-card">
+<h3>Антиспам без Akismet</h3>
+<p>Комментарии: honeypot-поле, которое боты заполняют, и тот же рейт-лимит. Сторонние антиспам-сервисы не подключены.</p>
+</article>
+<article class="case-card">
+<h3>Гигиена секретов</h3>
+<p>Токены ботов и ключи — только в настройках WordPress и локальных конфигах; в git и публикуемом коде их нет.</p>
+</article>
+</div>
+<div class="case-note">Сбор собственной аналитики заодно работал как тестовый стенд: отчёты по событиям показывали корректность трекинга и поведение ботов на сайте.</div>
 </section>
 <section id="catalog" class="proj-section">
-<p class="proj-section-title">02 / Выбор оборудования</p>
+<p class="proj-section-title">03 / Каталог и подбор</p>
 <h2 class="case-heading">От бренда и серии к конкретной модели</h2>
 <p>Каталог организован по брендам и сериям. Для моделей одного ряда реализовал переключение мощности и цвета. Фильтры помогают сузить ассортимент, сравнение — сопоставить характеристики, а избранное — сохранить варианты.</p>
 <div class="case-grid">
@@ -111,44 +135,91 @@ a { color:inherit; }
 </article>
 </div>
 </section>
+<figure class="case-figure"><a href="/img/projects/zenair-product.png" target="_blank" rel="noopener" aria-label="Открыть скриншот: Карточка кондиционера ZenAir"><img src="/img/projects/zenair-product.png" alt="Карточка кондиционера ZenAir с характеристиками и подбором" width="1440" height="900" loading="lazy"></a>
+<figcaption>Карточка товара: характеристики, связи с серией и похожими моделями.</figcaption>
+</figure>
 <figure class="case-figure"><a href="/img/projects/zenair-catalog.webp" target="_blank" rel="noopener" aria-label="Открыть скриншот: Каталог кондиционеров ZenAir с фильтрами и карточками товаров"><img src="/img/projects/zenair-catalog.webp" alt="Каталог кондиционеров ZenAir с фильтрами и карточками товаров" width="1440" height="1000" loading="lazy"></a>
 <figcaption>Каталог: фильтры и характеристики помогают перейти от большого ассортимента к подходящим вариантам.</figcaption>
 </figure>
 <section id="knowledge" class="proj-section">
-<p class="proj-section-title">03 / Контент и данные</p>
+<p class="proj-section-title">04 / Справочник функций</p>
 <h2 class="case-heading">Понятное объяснение технических функций</h2>
-<p>В карточке товара функции связаны с отдельными страницами справочника. Покупатель может перейти от названия технологии к объяснению её работы и посмотреть оборудование с этой возможностью.</p>
-<p>Разработал группировку родственных функций и связи между товарами, брендами и справочными материалами. Обзоры и статьи дополняют каталог и помогают разобраться в отличиях оборудования.</p>
-<div class="case-note">Техническое решение: каталог и справочник используют общие связи данных. Одна функция может участвовать в карточках товаров, фильтрах и отдельной информационной странице.</div>
+<p>Производители называют одну и ту же функцию по-разному: термодатчик в пульте — это I Feel у Gree, Follow Me у Midea, I-Feel у Electrolux. Я собрал справочник, где 523 особенности каталога сгруппированы по смыслу: одна группа — одна реальная функция и все её названия у разных брендов.</p>
+<p>В карточке товара функции связаны со страницами справочника: покупатель переходит от названия технологии к объяснению её работы и списку оборудования с этой возможностью.</p>
+<div class="case-note">Техническое решение: каталог и справочник используют общие связи данных. Одна функция участвует в карточках товаров, фильтрах и отдельной информационной странице одновременно.</div>
+</section>
+<figure class="case-figure"><a href="/img/projects/zenair-features.png" target="_blank" rel="noopener" aria-label="Открыть скриншот: Справочник особенностей кондиционеров ZenAir"><img src="/img/projects/zenair-features.png" alt="Справочник особенностей кондиционеров ZenAir: 523 функции сгруппированы по смыслу" width="1440" height="900" loading="lazy"></a>
+<figcaption>Справочник: 523 особенности каталога сгруппированы по смыслу, с числом моделей в каждой группе.</figcaption>
+</figure>
+<section id="data" class="proj-section">
+<p class="proj-section-title">05 / Пайплайн данных: 15 поставщиков</p>
+<h2 class="case-heading">От прайса поставщика до карточки на сайте</h2>
+<p>Ассортимент живёт в прайсах 15 поставщиков — PDF, XLSX и Google-таблицы. Я построил конвейер пакетной заливки: модели, серии, характеристики и описания заводятся в WooCommerce пакетом, каждая серия получает связи для переключения мощности и цвета.</p>
+<div class="case-grid">
+<article class="case-card">
+<h3>Правила цен по поставщикам</h3>
+<p>У каждого своя формула: розничная цена прайса, дилерская с коэффициентом или USD × курс НБРБ × маржа. Цены на сайте подтягиваются автоматически, позиции без цены уходят в «под заказ».</p>
+</article>
+<article class="case-card">
+<h3>Журнал заливки</h3>
+<p>Каждый бренд ведётся как трек «товары заведены → оформлены статьи и мета», с проверками через WooCommerce API на каждом шаге.</p>
+</article>
+</div>
+</section>
+<section id="ai" class="proj-section">
+<p class="proj-section-title">06 / ИИ-конвейер контента</p>
+<h2 class="case-heading">Агенты пишут, рисуют и следят за конкурентами</h2>
+<p>Контент сайта готовит конвейер ИИ-агентов по стадиям: товары → фото в галерею → картинки для статей → текст обзора → SEO-мета терминов → блок функций. Два агента могут параллельно вести разные бренды, не конфликтуя между собой.</p>
+<div class="case-grid">
+<article class="case-card">
+<h3>Статьи и тексты</h3>
+<p>Обзоры моделей, продающие описания брендов и серий, шаблонные SEO-тексты через админ-REST темы.</p>
+</article>
+<article class="case-card">
+<h3>Генерация картинок</h3>
+<p>Ракурсы товаров, миниатюры серий (обрезка белого фона, ресайз, загрузка в WP), баннеры акций и инфографика — с верификацией результата.</p>
+</article>
+<article class="case-card">
+<h3>Мониторинг конкурентов</h3>
+<p>Анализ выдачи по городам и нишам: статьи под незанятые запросы, где конкурировать проще.</p>
+</article>
+<article class="case-card">
+<h3>SEO-аналитика с прогнозом</h3>
+<p>Еженедельные отчёты из Search Console и собственной метрики: сбор позиций и прогноз развития разделов.</p>
+</article>
+</div>
 </section>
 <section id="integrations" class="proj-section">
-<p class="proj-section-title">04 / Интеграции</p>
-<h2 class="case-heading">Обращения, аналитика и поисковая структура</h2>
+<p class="proj-section-title">07 / Интеграции и аналитика</p>
+<h2 class="case-heading">Обращения, метрика и поисковая структура</h2>
 <div class="case-grid">
 <article class="case-card">
 <h3>Telegram</h3>
-<p>Передача обращений и заказов из форм магазина для дальнейшей обработки.</p>
+<p>Заказы и заявки из всех форм, события метрики и алерты безопасности — в каналы и ботов.</p>
 </article>
 <article class="case-card">
-<h3>Аналитика событий</h3>
-<p>Собственный сбор событий и REST-интерфейс для анализа действий посетителей.</p>
+<h3>Самописная метрика</h3>
+<p>Визиты, входы и выходы, рефереры, клики, анонимный visitor_id; фильтр ботов, батчинг отправки, рейт-лимит. REST-отчёты сравнивают периоды. Без сторонних счётчиков.</p>
 </article>
 <article class="case-card">
 <h3>SEO</h3>
-<p>Страницы брендов, серий и функций, SEO-метаданные через REST API, канонические адреса, карта сайта и структурированные данные.</p>
+<p>Английские URL каталога с картой 301-редиректов, страницы брендов и функций, метаданные через REST API, сайтмапы и структурированные данные (Organization, FAQPage).</p>
 </article>
 <article class="case-card">
-<h3>Каталог для приложения</h3>
-<p>ZenAir App получает оборудование из WooCommerce и использует его при подготовке коммерческих предложений.</p>
+<h3>Фиды и каталог для приложения</h3>
+<p>Google Merchant, Яндекс Бизнес, Pinterest. ZenAir App получает оборудование из WooCommerce для коммерческих предложений.</p>
 </article>
 </div>
 </section>
 <section id="result" class="proj-section">
-<p class="proj-section-title">05 / Результат</p>
-<h2 class="case-heading">Каталог, подбор и справочные материалы в одном продукте</h2>
-<p>Реализован магазин с собственной темой и модулями для выбора климатической техники. Кейс показывает работу со структурой технического ассортимента, пользовательскими сценариями и интеграциями WordPress/WooCommerce.</p>
-<p>В отдельном приложении менеджер использует оборудование из каталога для расчёта и отправки коммерческого предложения. Клиент получает документ, к которому может вернуться после сравнения вариантов.</p>
-</section><a class="case-related" href="/projects/zenair-app.html"><span>СВЯЗАННЫЙ ПРОЕКТ →</span><strong>ZenAir App — расчёт и отправка КП</strong>
+<p class="proj-section-title">08 / Результат и открытый код</p>
+<h2 class="case-heading">Магазин работает, код опубликован</h2>
+<p>Магазин работает на собственной теме: подбор, сравнение, справочник и автоматизация данных закрывают цикл от прайса поставщика до продажи. В отдельном приложении менеджер собирает из каталога коммерческое предложение — об этом отдельный кейс.</p>
+<p>Код темы и плагина SEO-мета выложен как портфолио: персональные данные заменены на вымышленные, защитные модули остаются в приватном репозитории, а в открытом — точки их интеграции.</p>
+</section>
+<figure class="case-figure"><a href="/img/projects/zenair-github.png" target="_blank" rel="noopener" aria-label="Открыть скриншот: Репозиторий zenairfree на GitHub"><img src="/img/projects/zenair-github.png" alt="Открытый репозиторий zenairfree на GitHub: тема WordPress, GPL-2.0, ссылка на живой сайт" width="1440" height="900" loading="lazy"></a>
+<figcaption>Открытый репозиторий: тема и плагин, GPL-2.0, чистая история коммитов.</figcaption>
+</figure><a class="case-related" href="/projects/zenair-app.html"><span>СВЯЗАННЫЙ ПРОЕКТ →</span><strong>ZenAir App — расчёт и отправка КП</strong>
 <p>React, TypeScript и автоматизированные проверки. Как из выбранного оборудования получается предложение для клиента.</p></a>
 <nav class="proj-nav" aria-label="Другие проекты"><a href="/projects/"><span class="proj-nav-label">← Архив</span><span class="proj-nav-title">Все проекты</span></a><a href="/#contacts"><span class="proj-nav-label">Связаться →</span><span class="proj-nav-title">Обсудить проект</span></a>
 </nav>
