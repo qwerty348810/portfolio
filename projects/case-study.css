@@ -15,12 +15,15 @@
 .case-card h3 { color: var(--heading); font-size: 16px; margin: 0 0 10px; }
 .case-card p { font-size: 14px; margin: 0; }
 .case-figure { margin: 32px 0 40px; }
-.case-figure a { display: block; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--panel); }
+.case-figure > a { display: block; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--panel); }
 .case-figure img { display: block; width: 100%; height: auto; max-height: 650px; object-fit: contain; }
+.case-figure--tall img { max-height: none; }
 .case-screens { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .case-screens .case-figure { margin-top: 0; }
 .case-screens-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .case-figure figcaption { margin-top: 12px; font-size: 12px; color: var(--light); }
+.case-figure figcaption a { display: inline; border: 0; border-radius: 0; background: none; padding: 0; margin-left: 6px; color: var(--accent); font: 500 12px 'JetBrains Mono', monospace; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(100,255,218,.4); }
+.case-figure figcaption a:hover { text-decoration-color: var(--accent); }
 .case-flow { display: grid; grid-template-columns: repeat(4, 1fr); padding: 0; list-style: none; gap: 12px; margin: 28px 0; counter-reset: stage; }
 .case-flow li { counter-increment: stage; border-top: 2px solid var(--border); padding: 16px 8px 0 0; font-size: 14px; color: var(--heading); }
 .case-flow li::before { content: '0' counter(stage); display: block; color: var(--accent); font: 12px 'JetBrains Mono', monospace; margin-bottom: 12px; }
